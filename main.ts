@@ -1,0 +1,2 @@
+f=require("fs"),m=f.readdirSync(p=process.env.MAKEFUN_INPUT_DIR||"/input")[0],
+f.writeFileSync(p+"/../output/"+m.slice(0,-2)+"out",(f.readFileSync(p+"/"+m)+"").replace(/\d+\s|(.)\1*/g,c=>c<"A"?"":c.length+c[0]))
